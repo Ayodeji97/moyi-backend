@@ -16,7 +16,7 @@ boundaries are enforced by tests. The repository is **public**.
 
 | For | Read |
 |---|---|
-| How to run, test and deploy; the module diagram | `README.md` |
+| How to run, test and deploy; the module diagram | `docs/DEVELOPMENT.md` |
 | Why a thing is the way it is | `adr/` — one numbered record per decision |
 | What is being built now, and the rules it must satisfy | `docs/superpowers/specs/` |
 | What went wrong before, honestly | `docs/learning-log.md` |
